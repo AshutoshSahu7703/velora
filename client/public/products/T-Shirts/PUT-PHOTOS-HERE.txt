@@ -1,0 +1,2 @@
+Is folder me T-Shirts ki 10 photos (jpg/png/webp) daalo. Seed inhe 10 products me baant dega.
+File ka naam colour ke saath rakho to colour apne aap set hoga, jaise black-1.jpg, olive-2.jpg.
